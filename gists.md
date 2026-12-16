@@ -1,6 +1,6 @@
 # 📝 Gists
 
-> 🗂️ **286 public gists** &nbsp;·&nbsp; 🕐 last refreshed 2026-12-16 12:01 UTC
+> 🗂️ **286 public gists** &nbsp;·&nbsp; 🕐 last refreshed 2026-12-16 18:01 UTC
 
 
 ## 📅 2026
@@ -11,7 +11,7 @@
 | [Kubernetes unwanted vendor dependencies status — December 2026](https://gist.github.com/dims/c8dd44ba82ed51dfc242b065a6ff2284) | `k8s-unwanted-deps-2026-12.md` +1 | 2026-04-26 | 3d ago |
 | [Kubernetes dependency security analysis (latest: 2026-12-12) and the regeneration prompt](https://gist.github.com/dims/e7e55d375149d0c3b4d38f85c8cea172) | `2026-04-23-dep-security-v2-prompt.md` +1 | 2026-04-24 | 3d ago |
 | [Kubernetes Dependency Reduction Assessment (Dec 12, 2026)](https://gist.github.com/dims/44936292606e746c8ccb032db67007b0) | `kubernetes-dependency-analysis.md` | 2025-12-22 | 3d ago |
-| [Upgrade regression hunt for Kubernetes v1.38 dependency and Go toolchain bumps. Incremental run of 2026-12-12 (base b63bb470f72, go1.27.5, control on an unchanged module set): client-go sends no ALPN to an https:// proxy (Go 1.27.5); the kubelet HTTPS probe cost of the TLS key share change measured against OpenSSL 3.5.5.](https://gist.github.com/dims/a6569ad97abac3a42a7ae426c3824e26) | `2026-12-05-upgrade-regressions.md` +7 | 2026-12-05 | 3d ago |
+| [Upgrade regression hunt for Kubernetes v1.38 dependency and Go toolchain bumps. Incremental run of 2026-12-12 (base b63bb470f72, go1.27.5, control on an unchanged module set): client-go sends no ALPN to an https:// proxy (Go 1.27.5); the kubelet HTTPS probe cost of the TLS key share change measured against OpenSSL 3.5.5.](https://gist.github.com/dims/a6569ad97abac3a42a7ae426c3824e26) | `2026-12-05-upgrade-regressions.md` +7 | 2026-12-05 | 4d ago |
 | [Go runtime: false sharing between profBlockLock and the block and mutex profile rates](https://gist.github.com/dims/315fa8834b4b49b6f9b5dac03c0d4b1c) | `go-runtime-profile-rate-false-sharing.md` | 2026-11-24 | 21d ago |
 | [How `k8s.io` and `sigs.k8s.io` Serve Go Vanity Imports](https://gist.github.com/dims/dd78680b549aca38dd60ec0c8a2c6200) | `vanity.md` | 2026-10-21 | 1mo ago |
 | [Kata Containers CRIU checkpoint/restore — design + intern test guide (PoC: dims/kata-containers criu-cr-containerd)](https://gist.github.com/dims/57d2f78550d749d6340bc426d1d9dd29) | `criu-checkpoint-restore-design.md` +1 | 2026-06-10 | 2mo ago |
@@ -110,7 +110,7 @@
 | [kubetest2-quick.sh](https://gist.github.com/dims/cbbcb80cf2ff21a1c6bea44380cd10f0) | `kubetest2-quick.sh` | 2024-07-18 | 2y 5mo ago |
 | [build-and-run-stress-tests.sh](https://gist.github.com/dims/89ef5a75dabd3d36c58cc9d4a1b9e188) | `build-and-run-stress-tests.sh` | 2024-07-05 | 2y 5mo ago |
 | [Run `eksdemo` / `kubetest2 ec2` and end to end tests](https://gist.github.com/dims/4bba3a390af3c553721b766f736efc07) | `run.sh` | 2024-07-03 | 2y 5mo ago |
-| [skip github action stale build checks](https://gist.github.com/dims/28d4be593eb4727d2089eff80e86a31e) | `skip.sh` | 2024-06-19 | 2y 5mo ago |
+| [skip github action stale build checks](https://gist.github.com/dims/28d4be593eb4727d2089eff80e86a31e) | `skip.sh` | 2024-06-19 | 2y 6mo ago |
 | [verify-repos.sh](https://gist.github.com/dims/9aeeacb7619865eb4bbb68a86165881d) | `verify-repos.sh` +1 | 2024-04-04 | 2y 8mo ago |
 | [gistfile1.txt](https://gist.github.com/dims/c59aa91dad40b0fa5679d58a1ac523d1) | `gistfile1.txt` | 2019-04-02 | 2y 8mo ago |
 | [try-1.12-rc2.sh](https://gist.github.com/dims/c8af7518fc8ea73d707dac12055d6663) | `try-1.12-rc2.sh` | 2018-09-20 | 2y 8mo ago |
@@ -277,7 +277,7 @@
 | [gistfile1.txt](https://gist.github.com/dims/6d24d32830921d061a3a85a320705c77) | `gistfile1.txt` | 2016-08-02 | 10y 4mo ago |
 | [print_signals.py](https://gist.github.com/dims/c2b4d6fe80fb29984b480ba14d71fda8) | `print_signals.py` +1 | 2016-07-29 | 10y 4mo ago |
 | [a.go](https://gist.github.com/dims/f0c6bde28e764c049fc891e03b02cf93) | `a.go` | 2016-07-22 | 10y 4mo ago |
-| [gistfile1.txt](https://gist.github.com/dims/6f16fb2c65d75c8be5c609c076b67b30) | `gistfile1.txt` | 2016-07-21 | 10y 4mo ago |
+| [gistfile1.txt](https://gist.github.com/dims/6f16fb2c65d75c8be5c609c076b67b30) | `gistfile1.txt` | 2016-07-21 | 10y 5mo ago |
 | [gistfile1.txt](https://gist.github.com/dims/16ef3687d78e826c4328d802de1d00b9) | `gistfile1.txt` | 2016-07-20 | 10y 5mo ago |
 | [gistfile1.txt](https://gist.github.com/dims/1a2a76ef1279b19a31d24926c0f9e5a7) | `gistfile1.txt` | 2016-07-15 | 10y 5mo ago |
 | [regit.sh](https://gist.github.com/dims/a28be63da4650b617be4a346eca271ff) | `regit.sh` | 2016-07-15 | 10y 5mo ago |
