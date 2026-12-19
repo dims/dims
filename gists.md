@@ -1,6 +1,6 @@
 # 📝 Gists
 
-> 🗂️ **286 public gists** &nbsp;·&nbsp; 🕐 last refreshed 2026-12-19 06:01 UTC
+> 🗂️ **286 public gists** &nbsp;·&nbsp; 🕐 last refreshed 2026-12-19 12:01 UTC
 
 
 ## 📅 2026
@@ -160,7 +160,7 @@
 
 | 📄 Gist | 🗃️ Files | 🌱 Created | ✏️ Updated |
 |--------|---------|-----------|-----------|
-| [Forward Docker unix socket](https://gist.github.com/dims/ca0ac30f7106e1af15a8) | `gistfile1.txt` | 2014-10-15 | 4y 12mo ago |
+| [Forward Docker unix socket](https://gist.github.com/dims/ca0ac30f7106e1af15a8) | `gistfile1.txt` | 2014-10-15 | 5y ago |
 | [TCE proposal template](https://gist.github.com/dims/b9cd0c191c785292a8efad34030faf48) | `YYYYMMDD-template.md` | 2021-12-14 | 5y ago |
 | [devstats yearly contribution to kubernetes](https://gist.github.com/dims/64288b86f443eeb583f35996750b33d3) | `gistfile1.txt` | 2021-11-15 | 5y 1mo ago |
 | [Run local-up-cluster.sh with containerd](https://gist.github.com/dims/1a48ce1eefb6b36bdee73e02f1aac8ed) | `restart-k8s-containerd.sh` | 2021-09-16 | 5y 3mo ago |
