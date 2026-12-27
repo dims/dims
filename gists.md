@@ -1,16 +1,16 @@
 # 📝 Gists
 
-> 🗂️ **286 public gists** &nbsp;·&nbsp; 🕐 last refreshed 2026-12-26 18:01 UTC
+> 🗂️ **286 public gists** &nbsp;·&nbsp; 🕐 last refreshed 2026-12-27 00:03 UTC
 
 
 ## 📅 2026
 
 | 📄 Gist | 🗃️ Files | 🌱 Created | ✏️ Updated |
 |--------|---------|-----------|-----------|
-| [Kubernetes Dependency Analysis (master ba9e7230ac7 vs v1.38.0, 2026-12-22) -- depstat](https://gist.github.com/dims/8fdfd022d555525490384eddd6aed611) | `00-kubernetes-dep-analysis.md` +12 | 2026-02-08 | 3d ago |
-| [Kubernetes unwanted vendor dependencies status — December 2026](https://gist.github.com/dims/c8dd44ba82ed51dfc242b065a6ff2284) | `k8s-unwanted-deps-2026-12.md` +1 | 2026-04-26 | 3d ago |
-| [Kubernetes dependency security analysis (latest: 2026-12-22) and the regeneration prompt](https://gist.github.com/dims/e7e55d375149d0c3b4d38f85c8cea172) | `2026-04-23-dep-security-v2-prompt.md` +1 | 2026-04-24 | 3d ago |
-| [Kubernetes Dependency Reduction Assessment (Dec 22, 2026)](https://gist.github.com/dims/44936292606e746c8ccb032db67007b0) | `kubernetes-dependency-analysis.md` | 2025-12-22 | 3d ago |
+| [Kubernetes Dependency Analysis (master ba9e7230ac7 vs v1.38.0, 2026-12-22) -- depstat](https://gist.github.com/dims/8fdfd022d555525490384eddd6aed611) | `00-kubernetes-dep-analysis.md` +12 | 2026-02-08 | 4d ago |
+| [Kubernetes unwanted vendor dependencies status — December 2026](https://gist.github.com/dims/c8dd44ba82ed51dfc242b065a6ff2284) | `k8s-unwanted-deps-2026-12.md` +1 | 2026-04-26 | 4d ago |
+| [Kubernetes dependency security analysis (latest: 2026-12-22) and the regeneration prompt](https://gist.github.com/dims/e7e55d375149d0c3b4d38f85c8cea172) | `2026-04-23-dep-security-v2-prompt.md` +1 | 2026-04-24 | 4d ago |
+| [Kubernetes Dependency Reduction Assessment (Dec 22, 2026)](https://gist.github.com/dims/44936292606e746c8ccb032db67007b0) | `kubernetes-dependency-analysis.md` | 2025-12-22 | 4d ago |
 | [Upgrade regression hunt for Kubernetes dependency and Go toolchain bumps. Incremental run of 2026-12-22 (base ba9e7230ac7, go1.27.5, old side v1.38.0): no new finding from ten module bumps; two known etcd issues (kubernetes/kubernetes#145232, #145239) tested by version and with their open etcd fixes; cel-go v0.33.5 repairs part of the CEL cost finding.](https://gist.github.com/dims/a6569ad97abac3a42a7ae426c3824e26) | `2026-12-05-upgrade-regressions.md` +8 | 2026-12-05 | 4d ago |
 | [Go runtime: false sharing between profBlockLock and the block and mutex profile rates](https://gist.github.com/dims/315fa8834b4b49b6f9b5dac03c0d4b1c) | `go-runtime-profile-rate-false-sharing.md` | 2026-11-24 | 1mo ago |
 | [How `k8s.io` and `sigs.k8s.io` Serve Go Vanity Imports](https://gist.github.com/dims/dd78680b549aca38dd60ec0c8a2c6200) | `vanity.md` | 2026-10-21 | 2mo ago |
@@ -227,7 +227,7 @@
 | [run_kubetest.sh](https://gist.github.com/dims/79a8ec3dd26c270940daa56518271e79) | `run_kubetest.sh` | 2018-02-16 | 8y 10mo ago |
 | [local.conf](https://gist.github.com/dims/43488ea7420c4275654d8e364d5bb464) | `local.conf` | 2018-02-07 | 8y 10mo ago |
 | [flush-iptables.sh](https://gist.github.com/dims/1772d4996c2e3935faab2ec70ced0559) | `flush-iptables.sh` | 2018-02-04 | 8y 10mo ago |
-| [cloud-controller-manager.sh](https://gist.github.com/dims/28b78c368eac7b8feff28105584b2129) | `cloud-controller-manager.sh` | 2018-01-02 | 8y 11mo ago |
+| [cloud-controller-manager.sh](https://gist.github.com/dims/28b78c368eac7b8feff28105584b2129) | `cloud-controller-manager.sh` | 2018-01-02 | 8y 12mo ago |
 ## 📅 2017
 
 | 📄 Gist | 🗃️ Files | 🌱 Created | ✏️ Updated |
